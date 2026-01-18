@@ -1,0 +1,13 @@
+# Node
+frontend/node_modules
+
+# Python
+backend/app/__pycache__
+backend/preventive_care.db
+
+# ML model binaries (optional if large)
+ml_training/models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
